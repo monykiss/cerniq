@@ -29,7 +29,7 @@
     "a11y:report": "node e2e/a11y-sweep/render-report.mjs"
   },
   "dependencies": {
-    "@sentry/nextjs": "^10.46.0",
+    "@sentry/nextjs": "^10.78.0",
     "@supabase/supabase-js": "^2.110.2",
     "@tanstack/react-query": "^5.100.10",
     "@types/dompurify": "^3.0.5",
